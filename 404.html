@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<title>Revue ARCA : nouvelle adresse</title>
+<script>
+  // Même page à la nouvelle adresse, avec ses paramètres et son ancre (#featured-n8, #commandes…).
+  (function () {
+    var chemin = location.pathname.replace(/^\/podcast-arca/, '');
+    location.replace('https://arca-societas.github.io/podcast-arca' + chemin + location.search + location.hash);
+  })();
+</script>
+<noscript><meta http-equiv="refresh" content="0; url=https://arca-societas.github.io/podcast-arca/"></noscript>
+</head>
+<body>
+<p>Cette page a changé d'adresse : <a href="https://arca-societas.github.io/podcast-arca/">arca-societas.github.io/podcast-arca</a>.</p>
+</body>
+</html>
